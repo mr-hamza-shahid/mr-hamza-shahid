@@ -1,13 +1,36 @@
-# Hi, I'm Muhammad Hamza Shahid
+<div align="center">
+
+<a href="https://github.com/mr-hamza-shahid">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3DDC84&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Muhammad+Hamza+Shahid+%F0%9F%91%8B;Android+%26+Flutter+Engineer;Kotlin+%C2%B7+Dart+%C2%B7+Clean+architecture;Shipping+apps+that+pass+store+review" alt="Typing intro" />
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=mr-hamza-shahid&label=Profile%20views&color=3DDC84&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/mr-hamza-shahid?label=Followers&style=flat&color=02569B" alt="Followers" />
+</p>
+
+</div>
+
+### About me
 
 Mobile engineer from Pakistan, building Android and Flutter apps. I care about apps that are clean to maintain and get through Google Play and App Store review the first time.
 
-### What I work with
+```kotlin
+data class Engineer(
+    val name: String = "Muhammad Hamza Shahid",
+    val role: String = "Android & Flutter Engineer",
+    val languages: List<String> = listOf("Kotlin", "Dart"),
+    val focus: List<String> = listOf("Android", "Flutter", "Store readiness", "Developer tooling"),
+    val currentlyBuilding: String = "Tools that catch store policy problems before review does",
+    val askMeAbout: String = "Why an app got rejected, and how to fix it",
+)
+```
 
-- **Android:** Kotlin, Android SDK, Gradle
-- **Cross-platform:** Flutter, Dart
-- **Store readiness:** Google Play policy, App Store Review Guidelines
-- **Tooling:** Git, AI-assisted development with Claude Code and Cursor
+### Tech I work with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,gradle,git,github,python&theme=dark" alt="Kotlin, Android Studio, Flutter, Dart, Gradle, Git, GitHub, Python" />
+</p>
 
 ### Open source
 
@@ -16,6 +39,23 @@ Mobile engineer from Pakistan, building Android and Flutter apps. I care about a
 | [android-play-policy-audit](https://github.com/mr-hamza-shahid/android-play-policy-audit) | Plugs into Claude Code, Cursor and other AI coding tools to audit Android, Flutter and React Native apps for Google Play policy problems, with fixes and deadlines. Also reviews paywall and ad screenshots. |
 | [ios-app-store-audit](https://github.com/mr-hamza-shahid/ios-app-store-audit) | The same idea for iOS: finds likely App Store rejections in Swift, Flutter and React Native projects before you submit. |
 
-### Right now
+### GitHub stats
 
-Building developer tools that catch store policy problems before review does.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mr-hamza-shahid&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com?user=mr-hamza-shahid&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+### Watch the snake eat my contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mr-hamza-shahid/mr-hamza-shahid/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mr-hamza-shahid/mr-hamza-shahid/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/mr-hamza-shahid/mr-hamza-shahid/output/github-snake.svg" />
+</picture>
+
+<div align="center">
+
+*Thanks for stopping by. Feel free to star a repo or open an issue.*
+
+</div>
