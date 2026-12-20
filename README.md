@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/mr-hamza-shahid">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3DDC84&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Muhammad+Hamza+Shahid+%F0%9F%91%8B;Android+%26+Flutter+Engineer;Kotlin+%C2%B7+Dart+%C2%B7+Clean+architecture;Shipping+apps+that+pass+store+review" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=3DDC84&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Muhammad+Hamza+Shahid+%F0%9F%91%8B;Cross-platform+Mobile+Engineer;Android+%C2%B7+iOS+%C2%B7+Flutter;One+codebase%2C+two+stores;Shipping+apps+that+pass+store+review" alt="Typing intro" />
 </a>
 
 <p>
@@ -13,14 +13,17 @@
 
 ### About me
 
-Mobile engineer from Pakistan, building Android and Flutter apps. I care about apps that are clean to maintain and get through Google Play and App Store review the first time.
+Cross-platform mobile engineer from Pakistan, building apps for Android and iOS. I care about apps that are clean to maintain and get through Google Play and App Store review the first time.
 
 ```kotlin
 data class Engineer(
     val name: String = "Muhammad Hamza Shahid",
-    val role: String = "Android & Flutter Engineer",
-    val languages: List<String> = listOf("Kotlin", "Dart"),
-    val focus: List<String> = listOf("Android", "Flutter", "Store readiness", "Developer tooling"),
+    val role: String = "Cross-platform Mobile Engineer",
+    val platforms: List<String> = listOf("Android", "iOS"),
+    val android: List<String> = listOf("Kotlin", "Jetpack Compose", "Coroutines & Flow"),
+    val ios: List<String> = listOf("Swift", "SwiftUI", "Xcode"),
+    val crossPlatform: List<String> = listOf("Flutter", "Kotlin Multiplatform", "React Native"),
+    val backend: List<String> = listOf("Firebase"),
     val currentlyBuilding: String = "Tools that catch store policy problems before review does",
     val askMeAbout: String = "Why an app got rejected, and how to fix it",
 )
@@ -29,7 +32,7 @@ data class Engineer(
 ### Tech I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,dart,gradle,git,github,python&theme=dark" alt="Kotlin, Android Studio, Flutter, Dart, Gradle, Git, GitHub, Python" />
+  <img src="https://skillicons.dev/icons?i=kotlin,swift,dart,flutter,react,androidstudio,apple,firebase,gradle,git,github&theme=dark" alt="Kotlin, Swift, Dart, Flutter, React Native, Android Studio, Apple platforms, Firebase, Gradle, Git, GitHub" />
 </p>
 
 ### Open source
